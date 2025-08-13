@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege">
+    <sys_scope_privilege action="INSERT_OR_UPDATE">
+        <operation>execute</operation>
+        <source_scope display_value="NeedIt Spoke">4601e161c3d3e6509fb2b91ed401319d</source_scope>
+        <status>allowed</status>
+        <sys_class_name>sys_scope_privilege</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2025-08-11 09:16:06</sys_created_on>
+        <sys_id>77a22d25c317e6509fb2b91ed40131ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Glide API: properties</sys_name>
+        <sys_package display_value="NeedIt Spoke" source="x_407456_needit_sp">4601e161c3d3e6509fb2b91ed401319d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">4601e161c3d3e6509fb2b91ed401319d</sys_scope>
+        <sys_update_name>sys_scope_privilege_77a22d25c317e6509fb2b91ed40131ad</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-08-11 09:16:06</sys_updated_on>
+        <target_name>Glide API: properties</target_name>
+        <target_scope display_value="Global">global</target_scope>
+        <target_type>scriptable</target_type>
+    </sys_scope_privilege>
+</record_update>
